@@ -32,8 +32,6 @@ enable_object_processing = True
 server = http://127.0.0.1:7912
 sync_rate = 5
 
-[simplyprint]
-
 [update_manager timelapse]
 type = git_repo
 primary_branch = main
@@ -55,20 +53,12 @@ is_system_service = False
 managed_services = klipper
 info_tags = desc=Cartographer Plugin
 
-[update_manager KlipperScreen]
-type = git_repo
-path = ~/KlipperScreen
-origin = https://github.com/moggieuk/KlipperScreen-Happy-Hare-Edition.git
-env = ~/.KlipperScreen-env/bin/python
-requirements = scripts/KlipperScreen-requirements.txt
-install_script = scripts/KlipperScreen-install.sh
-managed_services = KlipperScreen
-
 [update_manager Cartographer Firmware]
 type = git_repo
 path = ~/cartographer_firmware
-origin = https://github.com/Cartographer3D/cartographer_firmware.git
 is_system_service = False
+origin = https://github.com/Cartographer3D/cartographer_firmware.git
+primary_branch = main
 
 [update_manager crowsnest]
 type = git_repo
